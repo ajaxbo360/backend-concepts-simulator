@@ -26,7 +26,7 @@ An interactive web application that demonstrates 10 essential backend concepts t
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/backend-concepts-simulator.git
+git clone https://github.com/ajaxbo360/backend-concepts-simulator.git
 
 # Navigate to project directory
 cd backend-concepts-simulator
@@ -57,4 +57,4 @@ Contributions are welcome! Feel free to open issues or submit pull requests.
 
 ## 👨‍💻 Author
 
-Your Name - [Your GitHub Profile](https://github.com/YOUR_USERNAME)
+Your Name - [Your GitHub Profile](https://github.com/ajaxbo360)
